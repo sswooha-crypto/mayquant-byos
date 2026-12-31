@@ -8,6 +8,7 @@
 ## Official Demo & Free Technical Series
 - **Official Product Landing (UI 4종 미리보기)**: https://sswooha-crypto.github.io/mayquant-byos/
 - **Free Engineering Blog (1~15편 무료 공개)**: https://mayquant.tistory.com
+- **Free Sample Guard Code (1종 무료 체험)**: [examples/decimal_order_filter_sample.py](./examples/decimal_order_filter_sample.py)
 
 ## 5 Core Execution Guards (실전 버그 방어 5대 원칙)
 1. **Decimal Order Filter (`-1013 LOT_SIZE` / `MIN_NOTIONAL`)** — `ROUND_DOWN` + `format(val, "f")` fixed-point normalization without `float` drift or `1E-5` scientific notation.
